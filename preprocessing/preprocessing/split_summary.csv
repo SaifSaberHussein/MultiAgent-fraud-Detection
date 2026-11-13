@@ -1,4 +1,0 @@
-split,rows,fraud_transactions,fraud_rate_percent,file
-train,413378,14464,3.4989767234831075,preprocessing_outputs\train_raw.csv
-validation,88581,3100,3.4996218150619205,preprocessing_outputs\validation_raw.csv
-test,88581,3099,3.4984929047989977,preprocessing_outputs\test_raw.csv
