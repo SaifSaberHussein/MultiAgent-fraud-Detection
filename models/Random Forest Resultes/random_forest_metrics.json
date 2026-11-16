@@ -1,0 +1,25 @@
+{
+  "model": "random_forest",
+  "best_params": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_split": 2,
+    "min_samples_leaf": 1,
+    "max_features": 0.3,
+    "class_weight": null
+  },
+  "validation_metrics": {
+    "Accuracy": 0.9819713031011165,
+    "Precision": 0.9356521739130435,
+    "Recall": 0.5206451612903226,
+    "F1 score": 0.6690155440414508,
+    "ROC AUC": 0.9325956249096667
+  },
+  "test_metrics": {
+    "Accuracy": 0.9823889998983981,
+    "Precision": 0.955595026642984,
+    "Recall": 0.5208131655372701,
+    "F1 score": 0.6741854636591479,
+    "ROC AUC": 0.9366050459690798
+  }
+}
