@@ -1,3 +1,0 @@
-model,iterations,learning_rate,alpha,average_precision,roc_auc
-Tuned candidate,50,0.0005,0.001,0.6491169291667798,0.9147081826521721
-Baseline,50,0.001,0.0001,0.6487586274483765,0.9132069699699349

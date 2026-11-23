@@ -1,5 +1,0 @@
-params,mean_test_score,std_test_score,rank_test_score
-"{'clf__C': np.float64(0.01694976823788473), 'clf__class_weight': None, 'clf__solver': 'lbfgs'}",0.38211945983228696,0.04090177384561293,1
-"{'clf__C': np.float64(0.0074593432857265485), 'clf__class_weight': None, 'clf__solver': 'lbfgs'}",0.37887240245832854,0.04214993002657344,2
-"{'clf__C': np.float64(0.09846738873614563), 'clf__class_weight': None, 'clf__solver': 'lbfgs'}",0.3743459620585026,0.02437848223528914,3
-"{'clf__C': np.float64(0.0008263688714158015), 'clf__class_weight': 'balanced', 'clf__solver': 'lbfgs'}",0.3673126547659183,0.0401006199615174,4
